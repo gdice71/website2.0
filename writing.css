@@ -1,76 +1,3 @@
-.page-hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.12fr) minmax(280px, 0.88fr);
-    gap: 22px;
-    align-items: start;
-    padding-top: 24px;
-}
-
-.page-hero-copy {
-    padding-top: 18px;
-}
-
-.page-hero-copy h1 {
-    font-size: clamp(2.8rem, 5.8vw, 5.3rem);
-    line-height: 0.96;
-    letter-spacing: -0.06em;
-    font-weight: 700;
-    max-width: 10.5ch;
-}
-
-.page-hero-copy p {
-    max-width: 38rem;
-    margin-top: 18px;
-    color: var(--text-2);
-    font-size: 1.04rem;
-}
-
-.page-hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 26px;
-}
-
-.page-hero-panel {
-    padding: 26px;
-    border-radius: var(--radius-xl);
-}
-
-.page-panel-label {
-    display: inline-block;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    font-size: 0.72rem;
-    font-weight: 700;
-    color: var(--text-3);
-}
-
-.page-panel-list {
-    display: grid;
-    gap: 16px;
-    margin-top: 18px;
-}
-
-.page-panel-item {
-    display: grid;
-    gap: 4px;
-    padding: 18px;
-    border-radius: 20px;
-    background: rgba(255, 255, 255, 0.16);
-    border: 1px solid var(--border-subtle);
-}
-
-.page-panel-item strong {
-    font-size: 1.2rem;
-    letter-spacing: -0.04em;
-}
-
-.page-panel-item span {
-    color: var(--text-2);
-    font-size: 0.96rem;
-}
-
 .writing-library {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -109,9 +36,9 @@
 }
 
 .writing-entry:hover {
-    transform: translateY(-6px) scale(1.01);
+    transform: translateY(-3px);
     box-shadow: var(--shadow);
-    border-color: rgba(255, 255, 255, 0.8);
+    border-color: var(--border-strong);
     background: var(--surface-strong);
 }
 
@@ -181,7 +108,6 @@
 }
 
 @media (max-width: 980px) {
-    .page-hero,
     .notes-grid,
     .writing-library {
         grid-template-columns: 1fr;
@@ -189,16 +115,6 @@
 }
 
 @media (max-width: 720px) {
-    .page-hero {
-        padding-top: 8px;
-    }
-
-    .page-hero-copy h1 {
-        font-size: clamp(2.5rem, 13vw, 4rem);
-        max-width: 100%;
-    }
-
-    .page-hero-panel,
     .writing-note,
     .writing-body {
         padding: 20px;

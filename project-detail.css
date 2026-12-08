@@ -3,7 +3,7 @@
 }
 
 .project-hero {
-    min-height: calc(100vh - 110px);
+    min-height: min(720px, calc(100vh - 110px));
     display: grid;
     grid-template-columns: minmax(0, 1.02fr) minmax(300px, 0.78fr);
     gap: 22px;
@@ -64,7 +64,7 @@
 .project-meta-item {
     padding: 16px 18px;
     border-radius: 20px;
-    background: rgba(255, 255, 255, 0.16);
+    background: var(--surface-soft);
     border: 1px solid var(--border-subtle);
 }
 
@@ -175,7 +175,7 @@
 }
 
 .project-media:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     box-shadow: var(--shadow);
     background: var(--surface-strong);
 }
@@ -204,6 +204,24 @@
 
 .project-nav-card {
     align-items: start;
+}
+
+.project-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 22px;
+    margin-top: 4px;
+}
+
+.project-back-link {
+    color: var(--text-3);
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.project-back-link:hover {
+    color: var(--text-1);
 }
 
 .project-next-link {
@@ -246,4 +264,9 @@
     .project-nav-card {
         padding: 20px;
     }
+}
+
+.project-story-card p + p,
+.project-note-card p + p {
+    margin-top: 12px;
 }

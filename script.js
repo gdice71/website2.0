@@ -14,9 +14,12 @@ if (prefersReducedMotion) {
     body.classList.add('reduce-motion');
 }
 
-localStorage.removeItem('theme');
+const storage = {
+    get(key) { try { return localStorage.getItem(key); } catch { return null; } },
+    set(key, value) { try { localStorage.setItem(key, value); } catch { /* storage unavailable */ } }
+};
 
-const savedTheme = localStorage.getItem('site-theme');
+const savedTheme = storage.get('site-theme');
 if (savedTheme === 'light') {
     body.classList.add('theme-light');
 }
@@ -24,7 +27,7 @@ if (savedTheme === 'light') {
 const syncThemeToggle = () => {
     const isDark = !body.classList.contains('theme-light');
     themeToggle?.setAttribute('aria-pressed', String(isDark));
-    themeToggle?.setAttribute('aria-label', isDark ? 'Switch to orange light theme' : 'Switch to dark navy theme');
+    themeToggle?.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
 };
 
 syncThemeToggle();
@@ -32,7 +35,7 @@ syncThemeToggle();
 themeToggle?.addEventListener('click', () => {
     body.classList.toggle('theme-light');
     const theme = body.classList.contains('theme-light') ? 'light' : 'dark';
-    localStorage.setItem('site-theme', theme);
+    storage.set('site-theme', theme);
     syncThemeToggle();
 });
 

@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5V3WB974JP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5V3WB974JP');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="An exploratory Bayesian uncertainty study using a dyadic shell model by Grace Dice.">
@@ -18,20 +27,31 @@
 
     <header class="site-header">
         <nav class="glass-nav" aria-label="Primary navigation">
-            <a class="brand" href="index.html#home" aria-label="Grace Dice home"><span class="brand-mark">GD</span><span class="brand-text">Grace Dice</span></a>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+            <a class="brand" href="index.html" aria-label="Grace Dice home">
+                <span class="brand-mark">GD</span>
+                <span class="brand-text">Grace Dice</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+            </button>
+
             <div class="nav-links" id="nav-links">
-                <a href="index.html#home" class="nav-link">Home</a>
                 <a href="index.html#study" class="nav-link">Research &amp; Study</a>
                 <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
-                <a href="index.html#experience" class="nav-link">Experience</a>
+                <a href="experience.html" class="nav-link">Experience</a>
                 <a href="index.html#teaching" class="nav-link">Teaching</a>
                 <a href="writing.html" class="nav-link">Writing</a>
                 <a href="index.html#about" class="nav-link">About</a>
-                <a href="index.html#contact" class="nav-link">Contact</a>
             </div>
+
             <div class="nav-actions">
-                <button class="theme-toggle" type="button" aria-label="Switch color theme"><span class="theme-toggle-track"><span class="theme-toggle-thumb"></span></span></button>
+                <button class="theme-toggle" type="button" aria-label="Switch color theme">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                </button>
                 <a class="nav-cta" href="index.html#contact">Get in touch</a>
             </div>
         </nav>
@@ -107,15 +127,21 @@
 
         <section class="section">
             <div class="project-nav-card glass-card" data-reveal>
-                <span class="project-kicker">Archive</span>
-                <h2>Back to selected projects</h2>
-                <p>Return to the project archive to browse other engineering, computation, and design work.</p>
-                <a class="project-next-link" href="projects.html">Open project archive</a>
+                <span class="project-kicker">Next Project</span>
+                <h2>F1 Floor CFD Study</h2>
+                <p>CAD and CFD work comparing ride-height sensitivity and aerodynamic behaviour under the 2026 Formula 1 floor regulations.</p>
+                <div class="project-nav-links">
+                    <a class="project-next-link" href="project-f1-floor.html">Open next project &rarr;</a>
+                    <a class="project-back-link" href="projects.html">All projects</a>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer"><p>© 2026 Grace Dice</p><p>Research project</p></footer>
+    <footer class="site-footer">
+        <p>&copy; 2027 Grace Dice</p>
+        <p>Waterloo, ON</p>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
